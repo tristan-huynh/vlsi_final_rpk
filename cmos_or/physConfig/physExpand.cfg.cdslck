@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      tlhuynh
+HostName                       ece-cadence01-l.ad.mtu.edu
+ProcessIdentifier              213335
+ProcessCreationTime_UTC        1796320441
+ProcessCreationTime_Readable   Thu Dec  3 12:54:01 2026 EST
+AppIdentifier                  /opt/cadence-suite/virtuoso/tools.lnx86/dfII/bin/64bit/virtuoso
+OSType                         lnx86
+ReasonForPlacingEditLock       
+FilePathUsedToEditLock         /home/campus27/tlhuynh/ee4271_final_rpk/cmos_or/physConfig/physExpand.cfg
+TimeEditLocked                 Thu Dec  3 13:40:05 2026 EST
