@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      tlhuynh
+HostName                       ece-cadence01-l.ad.mtu.edu
+ProcessIdentifier              4187659
+ProcessCreationTime_UTC        1796852678
+ProcessCreationTime_Readable   Wed Dec  9 16:44:38 2026 EST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /home/campus27/tlhuynh/ee4271_final_rpk/control_unit_testbench/schematic/sch.oa.cdslck.dirlck
+TimeEditLocked                 Wed Dec  9 16:44:57 2026 EST
