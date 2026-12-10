@@ -18,5 +18,18 @@
 			<simdir>$AXL_PROJECT_DIR/ee4271_final_rpk/control_unit_testbench/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
 			<historyPsfSize>Not Computed</historyPsfSize>
 		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.0
+			<timestamp>Dec 10 14:52:13 2026</timestamp>
+			<uuid>{fa4e2cfc-8ea1-4eda-9ff9-c2a814381db0}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/campus27/tlhuynh/ee4271_final_rpk/control_unit_testbench/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/campus27/tlhuynh/ee4271_final_rpk/control_unit_testbench/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/home/campus27/tlhuynh/cadence/simulation/ee4271_final_rpk/control_unit_testbench/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/ee4271_final_rpk/control_unit_testbench/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+			<historyPsfSize>Not Computed</historyPsfSize>
+		</historyentry>
 	</history>
 </setupdb>
