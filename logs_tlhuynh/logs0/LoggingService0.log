@@ -1,9 +1,0 @@
-[Logging Service: 0]
-[2026-12-10 00:59:37.661 -0500] [INFO] [cadence.virtuoso.ade.loggingservice] - HistoryRecorderManager init {"dbBasePath": "/home/campus27/tlhuynh/ee4271_final_rpk/register_testbench/maestro/results/maestro"}
-[2026-12-10 00:59:37.661 -0500] [INFO] [cadence.virtuoso.ade.loggingservice] - useGRPC grpc service... {"brokerAddress": "ece-cadence01-l.ad.mtu.edu:36403", "serviceName": "DaVinciService_600399_1796882376", "axlSession": "fnxSession0"}
-[2026-12-10 00:59:37.662 -0500] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Logging Service has successfully started. Waiting for incoming messages ... {"hostname": "ece-cadence01-l.ad.mtu.edu", "processid": 602181, "logfile": "/home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/LoggingService0.log"}
-[2026-12-10 00:59:37.688 -0500] [INFO] [cadence.virtuoso.ade.loggingservice] - logging service gRPC started {"listening address": "ece-cadence01-l.ad.mtu.edu:42355"}
-[2026-12-10 01:02:49.438 -0500] [INFO] [cadence.virtuoso.ade.loggingservice] - Got exit signal in processControlMessage. Will exit. {}
-[2026-12-10 01:02:50.442 -0500] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Current memory used: 57.7188 MBytes, peak memory used: 57.7188 MBytes {"hostname": "ece-cadence01-l.ad.mtu.edu", "processid": 602181, "logfile": "/home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/LoggingService0.log"}
-[2026-12-10 01:02:50.442 -0500] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Stopping Logging Service process. {"hostname": "ece-cadence01-l.ad.mtu.edu", "processid": 602181, "logfile": "/home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/LoggingService0.log"}
-[2026-12-10 01:02:50.442 -0500] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Logging Service stop!!!! {"hostname": "ece-cadence01-l.ad.mtu.edu", "processid": 602181, "logfile": "/home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/LoggingService0.log"}
