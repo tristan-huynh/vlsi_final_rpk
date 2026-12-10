@@ -30,3 +30,36 @@
 \a cdsLibManager->libLineEdit->value = "sky130_fd_pr_main"
 \a cdsLibManager->libListBox->value = "ee4271_final_rpk"
 \a cdsLibManager->libLineEdit->value = "ee4271_final_rpk"
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->cellListBox->value = "register_testbench"
+\a cdsLibManager->cellLineEdit->value = "register_testbench"
+\a cdsLibManager->viewListBox->value = "maestro"
+\a cdsLibManager->viewLineEdit->value = "maestro"
+\o MPS request: edit design
+\a nrListItemAction(cdsLibManager->gdmXTView 0 0)
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->cellLineEdit->value = ""
+\w Warning: The directory: '/home/campus27/tlhuynh/tlhuynh_EE4271_Lab1_' does not exist
+\w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1_'.
+\w Warning: The directory: '/home/campus27/tlhuynh/tlhuynh_EE4271_Lab1' does not exist
+\w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1'.
+\a cdsLibManager->libListBox->value = "ee4271_final_rpk"
+\a cdsLibManager->libLineEdit->value = "ee4271_final_rpk"
+\a cdsLibManager->cellListBox->value = "register_testbench"
+\a cdsLibManager->cellLineEdit->value = "register_testbench"
+\a cdsLibManager->viewListBox->value = "maestro"
+\a cdsLibManager->viewLineEdit->value = "maestro"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "maestro"
+\a cdsLibManager->viewLineEdit->value = "maestro"
+\a nrSetWindowVisibility(cdsLibManager "hide")
+\a _lmgrCloseIconify("cdsLibManager" 1)
+\a nrSetCurrentWindow(cdsLibManager)
+\o MPS service: shutdown
+\o libManager is exiting.
+\a exit(0)
