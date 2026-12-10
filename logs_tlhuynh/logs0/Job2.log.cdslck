@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      tlhuynh
+HostName                       ece-cadence01-l.ad.mtu.edu
+ProcessIdentifier              594030
+ProcessCreationTime_UTC        1796882199
+ProcessCreationTime_Readable   Thu Dec 10 00:56:39 2026 EST
+AppIdentifier                  Unknown Application
+OSType                         lnx86
+ReasonForPlacingEditLock       lock for simulation monitor log file
+FilePathUsedToEditLock         /home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/Job2.log
+TimeEditLocked                 Thu Dec 10 00:56:39 2026 EST

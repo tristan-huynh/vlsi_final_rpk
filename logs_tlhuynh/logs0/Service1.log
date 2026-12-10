@@ -1,0 +1,157 @@
+\# Program start time:     UTC 2026.12.10 05:56:05.994
+\# Local time: EST (UTC-05:00) 2026.12.10 00:56:05.994
+\o Program:		@(#)$CDS: Virtuoso Studio version IC23.1-64b 04/22/2025 22:42 (sjfhw318) $
+\o Hierarchy:		/opt/cadence-suite/IC/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC23.1-64b.ISR14.32  (64-bit addresses)
+\# Command line:	/opt/cadence-suite/virtuoso/tools.lnx86/dfII/bin/64bit/virtuoso -beanhost ece-cadence01-l.ad.mtu.edu -beanport 11956 -beanbinlog  -beanLogFile /home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/amps_Service1.log -mpssession virtuoso587383 -mpshost ece-cadence01-l.ad.mtu.edu -davinciService DaVinciService_587383_1796882161 -scopedPid 587383 -axlSession fnxSession0 -axlServiceIdFlag 1 -uuid e154a08e-ab2a-476c-9891-c88a7530930e -heartbeat /dev/shm/swift-heartbeat.WXvZp9NIEl -log /home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/Service1.log -adeBrokerAddress ece-cadence01-l.ad.mtu.edu:35807 -noautostart -nographE -lscs 000175E1894CBE06FF0966E38F1FFC06BC4D77F893739406C52360AF8E199863DF2C6FBC821D9F67D0227DAAD243CD32C87766E3A12FFC06BC4D0DF9B1ECC2F5D75700001E23 -interactive -offlineExprEval -upfrontMode -fenixMode explorer -heartbeatTimeout  -lingerTimeout 300 -pointlifetime -1
+\# Host name (type):	ece-cadence01-l.ad.mtu.edu (x86_64)
+\# Operating system:	Linux 5.14.0-741.22.1.el9_9.x86_64 #1 SMP PREEMPT_DYNAMIC Tue Nov 10 17:29:31 EST 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:6328 (1024x868)
+\# Available geometry:			TL(0:0) BR(1023:867)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        752 MB
+\# Available memory:	      7,102 MB
+\# System memory:	     19,796 MB
+\# Maximum memory size:	     19,220 MB
+\# Max mem available:	      7,279 MB
+\# Initial memory used:	        176 MB
+\#        process size:	      1,550 MB
+\# Thread usage limits (effective/default):	maxthreads 62541/62541 maxload 4.00/4.00
+\# Qt version:		5.15.9
+\# Window Manager:	other
+\# User Name:		tlhuynh
+\o Working Directory:	ece-cadence01-l.ad.mtu.edu:/home/campus27/tlhuynh/ee4271_final_rpk
+\# Process Id:		592782
+\o 
+\o COPYRIGHT (C) 1992-2025  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2025  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading im.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading pegasusui.cxt
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading layers.cxt 
+\o Loading drv.cxt 
+\o Loading ams.cxt 
+\o Loading oasis.cxt 
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading socket.cxt 
+\o Loading analog.cxt 
+\o Loading par.cxt 
+\o Loading asimenv.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\# Memory report: using         299 MB, process size 1,719 MB at UTC 2026.12.10 05:56:09.064
+\o Loading adexl.cxt 
+\# Available memory:          6,910 MB at UTC 2026.12.10 05:56:16.549
+\# Memory report: Maximum memory size now 7,225 MB at UTC 2026.12.10 05:56:16.549
+\# Thread usage report: 6 active threads, active load 1.40 at UTC 2026.12.10 05:56:16.549
+\o *Info*    Exporting services from client ... 
+\o 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\o Loading sipLayout.cxt 
+\o Loading viva.cxt 
+\o Loading diagCenter.cxt 
+\o INFO (ELI-00333) License program mode is LSCS.
+\# [00:56:06.041865] Configured Lic search path (23.02-s006): /opt/cadence-suite/virtuoso/share/license/license.dat
+\o INFO (ELI-00302) Connecting to parent process (session=virtuoso587383, host=ece-cadence01-l.ad.mtu.edu). Connection mode is LSCS. Total timeout is 180 seconds. Connection timeout is 90 seconds.
+\o INFO (ELI-00303) Step 1: Connecting to parent. Time spent is 0 seconds.
+\o INFO (ELI-00304) The registration of the child 592782 within 90 seconds is being processed...
+\o INFO (ELI-00305) The result of registration is true. Time spent is 0 seconds.
+\o INFO (ELI-00308) The connection has ended. Result is true. Total time spent is 0 seconds.
+\w *WARNING* The directory: '/home/campus27/tlhuynh/tlhuynh_EE4271_Lab1_' does not exist
+\w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1_'.
+\w *WARNING* The directory: '/home/campus27/tlhuynh/tlhuynh_EE4271_Lab1' does not exist
+\w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1'.
+\o Loading NCSU CDK 1.5.1 customizations...
+\o loading vars from /opt/cadence-suite/ncsu/cdssetup/cdsenv for tool adle
+\o loading vars from /opt/cadence-suite/ncsu/cdssetup/cdsenv for tool asimenv
+\w *WARNING* envSetVal: Can't set the value of variable 'width',
+\w 	in tool[.partition] 'asimenv.plotting' - it has not been registered.
+\w *WARNING* envSetVal: Can't set the value of variable 'height',
+\w 	in tool[.partition] 'asimenv.plotting' - it has not been registered.
+\o loading vars from /opt/cadence-suite/ncsu/cdssetup/cdsenv for tool ddserv
+\o loading vars from /opt/cadence-suite/ncsu/cdssetup/cdsenv for tool layout
+\o loading vars from /opt/cadence-suite/ncsu/cdssetup/cdsenv for tool schematic
+\o loading vars from /opt/cadence-suite/ncsu/cdssetup/cdsenv for tool ui
+\o loading vars from ~/.cdsenv for tool license
+\o Loading NCSU SKILL routines...
+\w *WARNING* (def): redefining function cd from a lambda to be a nlambda
+\w *WARNING* (def): redefining function ls from a lambda to be a nlambda
+\o function pwd redefined
+\o Done loading NCSU_CDK customizations.
+\p > 
+\o Loading le.cxt 
+\w *WARNING* could not load font "-*-courier-medium-r-*-*-12-*", using font "fixed"
+\w *WARNING* could not load font "-*-helvetica-medium-r-*-*-12-*", using font "fixed"
+\w *WARNING* Font name -*-helvetica-medium-r-*-*-12-* is invalid 
+\w *WARNING* Font name -*-helvetica-medium-r-*-*-12-* is invalid 
+\w *WARNING* Font name -*-helvetica-medium-r-*-*-12-* is invalid 
+\o Loading tilp.cxt 
+\o Loading validator.cxt 
+\o Loading vrf.cxt 
+\o Loading multiTechPlugin.cxt 
+\o Loading exportDie.cxt 
+\# Loading perfDiag...
+\# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
+\# The Health Monitor tool is installed. You can access it from CIW - Tools - Diagnostic Center or use the shell command 'cdsPerfDiag -p 592782' to open it when Virtuoso freezes.
+\# INFO (PerfDiag): The private adle environment variable 'mfactorSplit' is set to value 'nil' different than default value 't'.
+\# (PerfDiag): Use backtrace from GLIBC.
+\i _axlRunServices()
+\# [00:56:18.255971] Periodic Lic check successful
+\# [00:56:18.255977] Feature usage summary:
+\o Loading simui.cxt 
+\o [2026-12-10 00:56:18.302 -0500] [PROCESS] [cadence.virtuoso.ade.services] - Netlist Service has successfully started. Waiting for incoming messages ... {"jobid": "1", "hostname": "ece-cadence01-l.ad.mtu.edu", "processid": 592782, "logfile": "/home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/Service1.log"}
+\# Memory report: using         442 MB, process size 2,248 MB at UTC 2026.12.10 05:56:22.348
+\# Thread usage report: 7 active threads, active load 1.40 at UTC 2026.12.10 05:56:28.365
+\# Memory report: Maximum memory size now 6,949 MB at UTC 2026.12.10 05:56:50.406
+\# Memory report: Maximum memory size now 7,091 MB at UTC 2026.12.10 05:57:00.433
+\# Memory report: Maximum memory size now 7,301 MB at UTC 2026.12.10 05:57:34.487
+\# Available memory:          5,334 MB at UTC 2026.12.10 05:57:56.584
+\# Memory report: Maximum memory size now 5,775 MB at UTC 2026.12.10 05:57:56.584
+\# Memory report: Maximum memory size now 5,448 MB at UTC 2026.12.10 05:58:06.617
+\# Memory report: Maximum memory size now 6,068 MB at UTC 2026.12.10 05:58:18.654
+\# Available memory:          6,008 MB at UTC 2026.12.10 05:58:28.681
+\# Memory report: Maximum memory size now 6,449 MB at UTC 2026.12.10 05:58:28.681
+\o 
+\o Loading vdsil.cxt 
+\o *Info*    Received signal SIGTERM.
+\o 
+\o 
+\# Lic Summary:
+\# [00:58:30.352891] Cdslmd servers:/opt/cadence-suite/virtuoso/share/license/license.dat
+\# [00:58:30.877200] Feature usage summary:
+\# Memory report: on exit            442 MB, process size 2,248 MB at UTC 2026.12.10 05:58:30.877
+\# Memory report: peak usage         442 MB, process size 2,248 MB
