@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      krminyon
+HostName                       ece-cadence01-l.ad.mtu.edu
+ProcessIdentifier              2182764
+ProcessCreationTime_UTC        1796677801
+ProcessCreationTime_Readable   Mon Dec  7 16:10:01 2026 EST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /home/campus17/krminyon/KM_VLSI_FinalProject/OutputLogic_CU/schematic/sch.oa.cdslck
+TimeEditLocked                 Mon Dec  7 16:10:27 2026 EST
