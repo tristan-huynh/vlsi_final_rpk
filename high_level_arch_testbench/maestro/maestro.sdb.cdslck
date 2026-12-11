@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      tlhuynh
+HostName                       ece-cadence01-l.ad.mtu.edu
+ProcessIdentifier              1976426
+ProcessCreationTime_UTC        1797016606
+ProcessCreationTime_Readable   Fri Dec 11 14:16:46 2026 EST
+AppIdentifier                  /opt/cadence-suite/virtuoso/tools.lnx86/dfII/bin/64bit/virtuoso
+OSType                         lnx86
+ReasonForPlacingEditLock       
+FilePathUsedToEditLock         /home/campus27/tlhuynh/ee4271_final_rpk/high_level_arch_testbench/maestro/maestro.sdb
+TimeEditLocked                 Fri Dec 11 14:19:25 2026 EST
