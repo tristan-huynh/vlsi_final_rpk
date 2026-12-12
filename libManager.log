@@ -25,3 +25,83 @@
 \a cdsLibManager->libLineEdit->value = "cdsDefTechLib"
 \a cdsLibManager->libListBox->value = "ee4271_final_rpk"
 \a cdsLibManager->libLineEdit->value = "ee4271_final_rpk"
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->cellListBox->value = "mux_4"
+\a cdsLibManager->cellLineEdit->value = "mux_4"
+\a cdsLibManager->cellListBox->value = "mux_2"
+\a cdsLibManager->cellLineEdit->value = "mux_2"
+\a cdsLibManager->viewListBox->value = "physConfig"
+\a cdsLibManager->viewLineEdit->value = "physConfig"
+\a cdsLibManager->viewListBox->value = "layout"
+\a cdsLibManager->viewLineEdit->value = "layout"
+\o MPS request: edit design
+\a nrListItemAction(cdsLibManager->gdmXTView 0 0)
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->cellLineEdit->value = ""
+\w Warning: The directory: '/home/campus27/tlhuynh/tlhuynh_EE4271_Lab1_' does not exist
+\w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1_'.
+\w Warning: The directory: '/home/campus27/tlhuynh/tlhuynh_EE4271_Lab1' does not exist
+\w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1'.
+\a cdsLibManager->libListBox->value = "ee4271_final_rpk"
+\a cdsLibManager->libLineEdit->value = "ee4271_final_rpk"
+\a cdsLibManager->cellListBox->value = "mux_2"
+\a cdsLibManager->cellLineEdit->value = "mux_2"
+\a cdsLibManager->viewListBox->value = "layout"
+\a cdsLibManager->viewLineEdit->value = "layout"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "layout"
+\a cdsLibManager->viewLineEdit->value = "layout"
+\a cdsLibManager->cellListBox->value = "mux_4"
+\a cdsLibManager->cellLineEdit->value = "mux_4"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a nrSetCurrentWindow(cdsLibManager)
+\a lmgrLogShowPopup("mainListPopup1" 84 413 2 "mux_4")
+\o MPS request: edit design
+\a nrListItemAction(cdsLibManager->cellListBox 32 0)
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->cellLineEdit->value = ""
+\w Warning: The directory: '/home/campus27/tlhuynh/tlhuynh_EE4271_Lab1_' does not exist
+\w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1_'.
+\w Warning: The directory: '/home/campus27/tlhuynh/tlhuynh_EE4271_Lab1' does not exist
+\w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1'.
+\a cdsLibManager->libListBox->value = "ee4271_final_rpk"
+\a cdsLibManager->libLineEdit->value = "ee4271_final_rpk"
+\a cdsLibManager->cellListBox->value = "mux_4"
+\a cdsLibManager->cellLineEdit->value = "mux_4"
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\o MPS request: edit design
+\a nrListItemAction(cdsLibManager->gdmXTView 0 0)
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->cellLineEdit->value = ""
+\w Warning: The directory: '/home/campus27/tlhuynh/tlhuynh_EE4271_Lab1_' does not exist
+\w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1_'.
+\w Warning: The directory: '/home/campus27/tlhuynh/tlhuynh_EE4271_Lab1' does not exist
+\w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1'.
+\a cdsLibManager->libListBox->value = "ee4271_final_rpk"
+\a cdsLibManager->libLineEdit->value = "ee4271_final_rpk"
+\a cdsLibManager->cellListBox->value = "mux_4"
+\a cdsLibManager->cellLineEdit->value = "mux_4"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->viewListBox->value = "layout"
+\a cdsLibManager->viewLineEdit->value = "layout"
+\a nrSetCurrentWindow(cdsLibManager)
