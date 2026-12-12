@@ -1,0 +1,9 @@
+// VerilogA for ee4271_final_rpk, high_level_arch_testbench_verilog2, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module high_level_arch_testbench_verilog2;
+
+
+endmodule

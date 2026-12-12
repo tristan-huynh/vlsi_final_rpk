@@ -1,6 +1,6 @@
 Starting Single Run, Sweeps and Corners...
 
-Current time: Fri Dec 11 14:21:01 2026 
+Current time: Fri Dec 11 19:47:52 2026 
 Best design point: 1
 Design specs: 
 	ee4271_final_rpk_high_level_arch_testbench_1	corner	Nominal - 
@@ -10,4 +10,4 @@ ExplorerRun.0
 Number of points completed: 1
 Number of simulation errors: 0
 ExplorerRun.0 completed. 
-Current time: Fri Dec 11 14:28:52 2026 
+Current time: Fri Dec 11 19:55:18 2026 
