@@ -2,7 +2,7 @@
 <setupdb version="7">history
 	<active>Active Setup</active>
 	<history>History
-		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="running">ExplorerRun.0
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.0
 			<timestamp>Dec 13 01:30:01 2026</timestamp>
 			<uuid>{dd85b32f-faba-44df-8be6-5e60fe6f111e}</uuid>
 			<locked>0</locked>
