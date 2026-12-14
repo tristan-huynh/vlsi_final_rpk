@@ -4,13 +4,13 @@
 # Information about current Edit Lock Owner.
 #
 LockStakeVersion               1.1
-LoginName                      bnpaddoc
+LoginName                      tlhuynh
 HostName                       ece-cadence01-l.ad.mtu.edu
-ProcessIdentifier              2107070
-ProcessCreationTime_UTC        1797022588
-ProcessCreationTime_Readable   Fri Dec 11 15:56:28 2026 EST
+ProcessIdentifier              1407059
+ProcessCreationTime_UTC        1797272625
+ProcessCreationTime_Readable   Mon Dec 14 13:23:45 2026 EST
 AppIdentifier                  OA File System Design Manager
 OSType                         unix
 ReasonForPlacingEditLock       OpenAccess edit lock
-FilePathUsedToEditLock         /home/campus18/bnpaddoc/ee4271_final_rpk/register_1/schematic/sch.oa.cdslck
-TimeEditLocked                 Fri Dec 11 18:14:07 2026 EST
+FilePathUsedToEditLock         /home/campus27/tlhuynh/ee4271_final_rpk/register_8/symbol/symbol.oa.cdslck
+TimeEditLocked                 Mon Dec 14 14:01:24 2026 EST

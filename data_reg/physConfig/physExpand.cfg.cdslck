@@ -4,13 +4,13 @@
 # Information about current Edit Lock Owner.
 #
 LockStakeVersion               1.1
-LoginName                      bnpaddoc
+LoginName                      tlhuynh
 HostName                       ece-cadence01-l.ad.mtu.edu
-ProcessIdentifier              2107070
-ProcessCreationTime_UTC        1797022578
-ProcessCreationTime_Readable   Fri Dec 11 15:56:18 2026 EST
+ProcessIdentifier              1407059
+ProcessCreationTime_UTC        1797272617
+ProcessCreationTime_Readable   Mon Dec 14 13:23:37 2026 EST
 AppIdentifier                  /opt/cadence-suite/virtuoso/tools.lnx86/dfII/bin/64bit/virtuoso
 OSType                         lnx86
 ReasonForPlacingEditLock       
-FilePathUsedToEditLock         /home/campus18/bnpaddoc/ee4271_final_rpk/register_1/physConfig/physExpand.cfg
-TimeEditLocked                 Fri Dec 11 18:20:41 2026 EST
+FilePathUsedToEditLock         /home/campus27/tlhuynh/ee4271_final_rpk/data_reg/physConfig/physExpand.cfg
+TimeEditLocked                 Mon Dec 14 13:28:15 2026 EST
