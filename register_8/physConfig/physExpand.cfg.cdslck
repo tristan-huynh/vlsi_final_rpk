@@ -12,5 +12,5 @@ ProcessCreationTime_Readable   Mon Dec 14 13:23:37 2026 EST
 AppIdentifier                  /opt/cadence-suite/virtuoso/tools.lnx86/dfII/bin/64bit/virtuoso
 OSType                         lnx86
 ReasonForPlacingEditLock       
-FilePathUsedToEditLock         /home/campus27/tlhuynh/ee4271_final_rpk/data_reg/physConfig/physExpand.cfg
-TimeEditLocked                 Mon Dec 14 13:28:15 2026 EST
+FilePathUsedToEditLock         /home/campus27/tlhuynh/ee4271_final_rpk/register_8/physConfig/physExpand.cfg
+TimeEditLocked                 Mon Dec 14 14:06:05 2026 EST
