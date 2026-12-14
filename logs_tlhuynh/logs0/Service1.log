@@ -1,0 +1,90 @@
+\# Program start time:     UTC 2026.12.14 03:44:23.352
+\# Local time: EST (UTC-05:00) 2026.12.13 22:44:23.352
+\o Program:		@(#)$CDS: Virtuoso Studio version IC23.1-64b 04/22/2025 22:42 (sjfhw318) $
+\o Hierarchy:		/opt/cadence-suite/IC/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC23.1-64b.ISR14.32  (64-bit addresses)
+\# Command line:	/opt/cadence-suite/virtuoso/tools.lnx86/dfII/bin/64bit/virtuoso -beanhost ece-cadence01-l.ad.mtu.edu -beanport 11347 -beanbinlog  -beanLogFile /home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/amps_Service1.log -mpssession virtuoso851176 -mpshost ece-cadence01-l.ad.mtu.edu -davinciService DaVinciService_851176_1797219858 -scopedPid 851176 -axlSession fnxSession0 -axlServiceIdFlag 1 -uuid fcbc9461-a093-4640-a1fe-ac15b39bafac -heartbeat /dev/shm/swift-heartbeat.StmF9I4xiV -log /home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/Service1.log -adeBrokerAddress ece-cadence01-l.ad.mtu.edu:45729 -noautostart -nographE -lscs 000175E1894CBE06FF0966E38F1FFC06BC4D77F893739406C52360AF8E199863DF2C6FBC821D9F67D0227DAAD241CD30C87766E3A12FFC06BC4D0DFCE90A9A13D75200001E06 -interactive -offlineExprEval -upfrontMode -fenixMode explorer -heartbeatTimeout  -lingerTimeout 300 -pointlifetime -1
+\# Host name (type):	ece-cadence01-l.ad.mtu.edu (x86_64)
+\# Operating system:	Linux 5.14.0-741.22.1.el9_9.x86_64 #1 SMP PREEMPT_DYNAMIC Tue Nov 10 17:29:31 EST 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:2885 (1024x868)
+\# Available geometry:			TL(0:0) BR(1023:867)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        764 MB
+\# Available memory:	      7,784 MB
+\# System memory:	     19,796 MB
+\# Maximum memory size:	     19,209 MB
+\# Max mem available:	      7,960 MB
+\# Initial memory used:	        176 MB
+\#        process size:	      1,550 MB
+\# Thread usage limits (effective/default):	maxthreads 62541/62541 maxload 4.00/4.00
+\# Qt version:		5.15.9
+\# Window Manager:	other
+\# User Name:		tlhuynh
+\o Working Directory:	ece-cadence01-l.ad.mtu.edu:/home/campus27/tlhuynh/ee4271_final_rpk
+\# Process Id:		853424
+\o 
+\o COPYRIGHT (C) 1992-2025  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2025  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading im.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading pegasusui.cxt
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading layers.cxt 
+\o Loading drv.cxt 
+\o Loading ams.cxt 
+\o Loading oasis.cxt 
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading socket.cxt 
+\o Loading analog.cxt 
+\o Loading par.cxt 
+\o Loading asimenv.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\# Memory report: using         298 MB, process size 1,714 MB at UTC 2026.12.14 03:44:25.375
+\o Loading adexl.cxt 
+\o *Info*    Exporting services from client ... 
+\o 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\o Loading sipLayout.cxt 
+\o Loading viva.cxt 
+\o 
+\o Loading vdsil.cxt 
+\o *Info*    Received signal SIGTERM.
+\o 
+\o 
+\o Loading simui.cxt 
+\# Memory report: on exit            335 MB, process size 1,755 MB at UTC 2026.12.14 03:44:29.134
+\# Memory report: peak usage         335 MB, process size 1,755 MB

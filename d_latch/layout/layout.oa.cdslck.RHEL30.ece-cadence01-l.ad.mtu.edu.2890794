@@ -6,11 +6,11 @@
 LockStakeVersion               1.1
 LoginName                      tlhuynh
 HostName                       ece-cadence01-l.ad.mtu.edu
-ProcessIdentifier              252340
-ProcessCreationTime_UTC        1796867678
-ProcessCreationTime_Readable   Wed Dec  9 20:54:38 2026 EST
+ProcessIdentifier              2890794
+ProcessCreationTime_UTC        1797103694
+ProcessCreationTime_Readable   Sat Dec 12 14:28:14 2026 EST
 AppIdentifier                  OA File System Design Manager
 OSType                         unix
 ReasonForPlacingEditLock       OpenAccess edit lock
-FilePathUsedToEditLock         /home/campus27/tlhuynh/ee4271_final_rpk/alu_1_testbench/schematic/sch.oa.cdslck
-TimeEditLocked                 Wed Dec  9 21:07:26 2026 EST
+FilePathUsedToEditLock         /home/campus27/tlhuynh/ee4271_final_rpk/d_latch/layout/layout.oa.cdslck
+TimeEditLocked                 Sat Dec 12 16:06:51 2026 EST

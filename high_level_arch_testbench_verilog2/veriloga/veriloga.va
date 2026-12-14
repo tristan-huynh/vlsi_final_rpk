@@ -1,7 +1,8 @@
+
 `include "constants.vams"
 `include "disciplines.vams"
 
-module mem256_fib (clk, memwrite, adr, writedata, memdata);
+module mem256_alltest (clk, memwrite, adr, writedata, memdata);
     input  clk, memwrite;
     input  [7:0] adr, writedata;
     output [7:0] memdata;
@@ -11,10 +12,9 @@ module mem256_fib (clk, memwrite, adr, writedata, memdata);
     parameter real    vdd     = 1.8;    // Sky130 supply
     parameter real    tr      = 100p;   // output rise/fall time
     parameter integer wr_edge = -1;     // -1 = write on FALLING clk edge (CPU flops are rising-edge)
-                                        // +1 = write on RISING clk edge  (if CPU flops are falling-edge)
 
     integer mem[0:255];
-    integer a, wd, i, nwrites;
+    integer a, wd, i, nwrites, nfail;
     real    vth;
     genvar  j;
 
@@ -25,34 +25,75 @@ module mem256_fib (clk, memwrite, adr, writedata, memdata);
             for (i = 0; i < 256; i = i + 1)
                 mem[i] = 0;
 
-            // ---------------- program (decimal values, hex in comments) ----------------
-            // 0x00: addi $3, $0, 8      = 0x20030008     n  = 8
-            mem[0]  = 8;   mem[1]  = 0;   mem[2]  = 3;   mem[3]  = 32;
-            // 0x04: addi $4, $0, 1      = 0x20040001     f1 = 1
-            mem[4]  = 1;   mem[5]  = 0;   mem[6]  = 4;   mem[7]  = 32;
-            // 0x08: addi $5, $0, -1     = 0x2005FFFF     f2 = -1
-            mem[8]  = 255; mem[9]  = 255; mem[10] = 5;   mem[11] = 32;
-            // 0x0C: loop: beq $3, $0, end = 0x10600004   (target = 0x10 + 4*4 = 0x20)
-            mem[12] = 4;   mem[13] = 0;   mem[14] = 96;  mem[15] = 16;
-            // 0x10: add  $4, $4, $5     = 0x00852020     f1 = f1 + f2
-            mem[16] = 32;  mem[17] = 32;  mem[18] = 133; mem[19] = 0;
-            // 0x14: sub  $5, $4, $5     = 0x00852822     f2 = f1 - f2
-            mem[20] = 34;  mem[21] = 40;  mem[22] = 133; mem[23] = 0;
-            // 0x18: addi $3, $3, -1     = 0x2063FFFF     n  = n - 1
-            mem[24] = 255; mem[25] = 255; mem[26] = 99;  mem[27] = 32;
-            // 0x1C: j loop              = 0x08000003     (target = {Instr<5:0>,00} = 0x0C)
-            mem[28] = 3;   mem[29] = 0;   mem[30] = 0;   mem[31] = 8;
-            // 0x20: end: sb $4, 255($0) = 0xC00400FF     op 110000, rs = $0, rt = $4 -> mem[0xFF] = $4
-            mem[32] = 255; mem[33] = 0;   mem[34] = 4;   mem[35] = 192;
+            // ---------------- program (little-endian: byte at PC -> Instr<7:0>) ----------------
+            // 0x00: lb   $1, 0x80($0)   = 0x80010080   $1 = A = 0111 (7)
+            mem[0] = 128;  mem[1] = 0;  mem[2] = 1;  mem[3] = 128;
+            // 0x04: lb   $2, 0x81($0)   = 0x80020081   $2 = B = 1010 (10)
+            mem[4] = 129;  mem[5] = 0;  mem[6] = 2;  mem[7] = 128;
+            // 0x08: add  $3, $1, $2     = 0x00221820   7+10 = 17 (0x11)
+            mem[8] = 32;  mem[9] = 24;  mem[10] = 34;  mem[11] = 0;
+            // 0x0C: sb   $3, 0xA0($0)   = 0xC00300A0
+            mem[12] = 160;  mem[13] = 0;  mem[14] = 3;  mem[15] = 192;
+            // 0x10: sub  $3, $1, $2     = 0x00221822   7-10 = -3 (0xFD)
+            mem[16] = 34;  mem[17] = 24;  mem[18] = 34;  mem[19] = 0;
+            // 0x14: sb   $3, 0xA1($0)   = 0xC00300A1
+            mem[20] = 161;  mem[21] = 0;  mem[22] = 3;  mem[23] = 192;
+            // 0x18: and  $3, $1, $2     = 0x00221824   0111&1010 = 0010
+            mem[24] = 36;  mem[25] = 24;  mem[26] = 34;  mem[27] = 0;
+            // 0x1C: sb   $3, 0xA2($0)   = 0xC00300A2
+            mem[28] = 162;  mem[29] = 0;  mem[30] = 3;  mem[31] = 192;
+            // 0x20: or   $3, $1, $2     = 0x00221825   0111|1010 = 1111
+            mem[32] = 37;  mem[33] = 24;  mem[34] = 34;  mem[35] = 0;
+            // 0x24: sb   $3, 0xA3($0)   = 0xC00300A3
+            mem[36] = 163;  mem[37] = 0;  mem[38] = 3;  mem[39] = 192;
+            // 0x28: slt  $3, $1, $2     = 0x0022182A   7<10 -> 1
+            mem[40] = 42;  mem[41] = 24;  mem[42] = 34;  mem[43] = 0;
+            // 0x2C: sb   $3, 0xA4($0)   = 0xC00300A4
+            mem[44] = 164;  mem[45] = 0;  mem[46] = 3;  mem[47] = 192;
+            // 0x30: slt  $3, $2, $1     = 0x0041182A   10<7 -> 0
+            mem[48] = 42;  mem[49] = 24;  mem[50] = 65;  mem[51] = 0;
+            // 0x34: sb   $3, 0xA5($0)   = 0xC00300A5
+            mem[52] = 165;  mem[53] = 0;  mem[54] = 3;  mem[55] = 192;
+            // 0x38: addi $3, $2, -3     = 0x2043FFFD   10-3 = 7 (neg imm)
+            mem[56] = 253;  mem[57] = 255;  mem[58] = 67;  mem[59] = 32;
+            // 0x3C: sb   $3, 0xA6($0)   = 0xC00300A6
+            mem[60] = 166;  mem[61] = 0;  mem[62] = 3;  mem[63] = 192;
+            // 0x40: beq  $1, $2, +1     = 0x10220001   NOT taken (7 != 10)
+            mem[64] = 1;  mem[65] = 0;  mem[66] = 34;  mem[67] = 16;
+            // 0x44: addi $3, $0, 0x11   = 0x20030011   must execute
+            mem[68] = 17;  mem[69] = 0;  mem[70] = 3;  mem[71] = 32;
+            // 0x48: beq  $1, $1, +1     = 0x10210001   TAKEN -> 0x50
+            mem[72] = 1;  mem[73] = 0;  mem[74] = 33;  mem[75] = 16;
+            // 0x4C: addi $3, $0, 0x55   = 0x20030055   must be SKIPPED
+            mem[76] = 85;  mem[77] = 0;  mem[78] = 3;  mem[79] = 32;
+            // 0x50: sb   $3, 0xA7($0)   = 0xC00300A7   expect 0x11
+            mem[80] = 167;  mem[81] = 0;  mem[82] = 3;  mem[83] = 192;
+            // 0x54: j    0x5C           = 0x08000017
+            mem[84] = 23;  mem[85] = 0;  mem[86] = 0;  mem[87] = 8;
+            // 0x58: sb   $1, 0xA9($0)   = 0xC00100A9   must be SKIPPED
+            mem[88] = 169;  mem[89] = 0;  mem[90] = 1;  mem[91] = 192;
+            // 0x5C: addi $3, $0, 0x5A   = 0x2003005A   jump landed
+            mem[92] = 90;  mem[93] = 0;  mem[94] = 3;  mem[95] = 32;
+            // 0x60: sb   $3, 0xA8($0)   = 0xC00300A8   expect 0x5A
+            mem[96] = 168;  mem[97] = 0;  mem[98] = 3;  mem[99] = 192;
+            // 0x64: add  $0, $1, $2     = 0x00220020   try to write $0
+            mem[100] = 32;  mem[101] = 0;  mem[102] = 34;  mem[103] = 0;
+            // 0x68: sb   $0, 0xAA($0)   = 0xC00000AA   expect 0 ($0 hardwired)
+            mem[104] = 170;  mem[105] = 0;  mem[106] = 0;  mem[107] = 192;
+            // 0x6C: lb   $3, 0xA0($0)   = 0x800300A0   load back stored add result
+            mem[108] = 160;  mem[109] = 0;  mem[110] = 3;  mem[111] = 128;
+            // 0x70: sb   $3, 0xAB($0)   = 0xC00300AB   expect 0x11
+            mem[112] = 171;  mem[113] = 0;  mem[114] = 3;  mem[115] = 192;
+            // 0x74: j    0x74           = 0x0800001D   spin here (done)
+            mem[116] = 29;  mem[117] = 0;  mem[118] = 0;  mem[119] = 8;
 
-            // ---- added after the book program, for checking ----
-            // 0x24: lb   $1, 255($0)    = 0x800100FF     read back: MemData shows 0x0D at Addr = 0xFF
-            mem[36] = 255; mem[37] = 0;   mem[38] = 1;   mem[39] = 128;
-            // 0x28: j    0x28           = 0x0800000A     spin here instead of running into zeros
-            mem[40] = 10;  mem[41] = 0;   mem[42] = 0;   mem[43] = 8;
 
             // ---------------- data ----------------
-            mem[255] = 170;  // 0xFF = 0xAA marker; sb should overwrite it with 0x0D
+            mem[128] = 7;    // 0x80 = A = 0111 (course test vector)
+            mem[129] = 10;   // 0x81 = B = 1010 (course test vector)
+            // result area 0xA0..0xAB starts as 0xEE so a missing write shows up
+            for (i = 160; i <= 171; i = i + 1)
+                mem[i] = 238;
         end
 
         // decode address and write data from bus voltages
@@ -68,16 +109,40 @@ module mem256_fib (clk, memwrite, adr, writedata, memdata);
             if (V(memwrite) > vth) begin
                 mem[a] = wd;
                 nwrites = nwrites + 1;
-                $strobe("mem256_fib: WRITE mem[0x%h] = 0x%h (%d) at t = %g s", a, wd, wd, $abstime);
+                $strobe("mem256_alltest: WRITE mem[0x%h] = %d at t = %g s", a, wd, $abstime);
             end
         end
 
-        // end-of-sim report in spectre.out
+        // end-of-sim self check (results in spectre.out)
         @(final_step) begin
-            $strobe("mem256_fib: %d write(s); mem[0xFF] = 0x%h (%d), expected 0x0D (13)",
-                    nwrites, mem[255], mem[255]);
-            if (mem[255] == 13) $strobe("mem256_fib: PASS");
-            else                $strobe("mem256_fib: FAIL");
+            nfail = 0;
+            $strobe("mem256_alltest: ---- results (%d writes, expected 11) ----", nwrites);
+            if (mem[160] == 17) $strobe("  PASS  add  7+10                            mem[0xA0] = %d", mem[160]);
+            else begin $strobe("  FAIL  add  7+10                            mem[0xA0] = %d, expected 17", mem[160]); nfail = nfail + 1; end
+            if (mem[161] == 253) $strobe("  PASS  sub  7-10 = -3 (0xFD)                mem[0xA1] = %d", mem[161]);
+            else begin $strobe("  FAIL  sub  7-10 = -3 (0xFD)                mem[0xA1] = %d, expected 253", mem[161]); nfail = nfail + 1; end
+            if (mem[162] == 2) $strobe("  PASS  and  0111&1010                       mem[0xA2] = %d", mem[162]);
+            else begin $strobe("  FAIL  and  0111&1010                       mem[0xA2] = %d, expected 2", mem[162]); nfail = nfail + 1; end
+            if (mem[163] == 15) $strobe("  PASS  or   0111|1010                       mem[0xA3] = %d", mem[163]);
+            else begin $strobe("  FAIL  or   0111|1010                       mem[0xA3] = %d, expected 15", mem[163]); nfail = nfail + 1; end
+            if (mem[164] == 1) $strobe("  PASS  slt  7<10 (true)                     mem[0xA4] = %d", mem[164]);
+            else begin $strobe("  FAIL  slt  7<10 (true)                     mem[0xA4] = %d, expected 1", mem[164]); nfail = nfail + 1; end
+            if (mem[165] == 0) $strobe("  PASS  slt  10<7 (false)                    mem[0xA5] = %d", mem[165]);
+            else begin $strobe("  FAIL  slt  10<7 (false)                    mem[0xA5] = %d, expected 0", mem[165]); nfail = nfail + 1; end
+            if (mem[166] == 7) $strobe("  PASS  addi 10+(-3)                         mem[0xA6] = %d", mem[166]);
+            else begin $strobe("  FAIL  addi 10+(-3)                         mem[0xA6] = %d, expected 7", mem[166]); nfail = nfail + 1; end
+            if (mem[167] == 17) $strobe("  PASS  beq  not-taken + taken               mem[0xA7] = %d", mem[167]);
+            else begin $strobe("  FAIL  beq  not-taken + taken               mem[0xA7] = %d, expected 17", mem[167]); nfail = nfail + 1; end
+            if (mem[168] == 90) $strobe("  PASS  j    landed at target                mem[0xA8] = %d", mem[168]);
+            else begin $strobe("  FAIL  j    landed at target                mem[0xA8] = %d, expected 90", mem[168]); nfail = nfail + 1; end
+            if (mem[169] == 238) $strobe("  PASS  j    skipped next instr (untouched)  mem[0xA9] = %d", mem[169]);
+            else begin $strobe("  FAIL  j    skipped next instr (untouched)  mem[0xA9] = %d, expected 238", mem[169]); nfail = nfail + 1; end
+            if (mem[170] == 0) $strobe("  PASS  $0   stays zero                      mem[0xAA] = %d", mem[170]);
+            else begin $strobe("  FAIL  $0   stays zero                      mem[0xAA] = %d, expected 0", mem[170]); nfail = nfail + 1; end
+            if (mem[171] == 17) $strobe("  PASS  lb   reads back stored value         mem[0xAB] = %d", mem[171]);
+            else begin $strobe("  FAIL  lb   reads back stored value         mem[0xAB] = %d, expected 17", mem[171]); nfail = nfail + 1; end
+            if (nfail == 0 && nwrites == 11) $strobe("mem256_alltest: ALL TESTS PASSED");
+            else $strobe("mem256_alltest: %d FAILED check(s), %d write(s)", nfail, nwrites);
         end
 
         // combinational read

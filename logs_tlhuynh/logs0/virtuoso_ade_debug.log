@@ -1,0 +1,10 @@
+[ADE GUI: 851176]
+[2026-12-13 22:44:20.914 -0500] [PROCESS] [cadence.virtuoso.ade.gui] - /home/campus27/tlhuynh/ee4271_final_rpk/.tmp_tlhuynh/.cmddir0/swiftLoggingService0 is starting {"logfile": "/home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/LoggingService0.log"}
+[2026-12-13 22:44:21.031 -0500] [PROCESS] [cadence.virtuoso.ade.gui] - /home/campus27/tlhuynh/ee4271_final_rpk/.tmp_tlhuynh/.cmddir0/swiftNetlistService1 is starting {"logfile": "/home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/Service1.log"}
+[2026-12-13 22:44:21.032 -0500] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '0'
+ {"logfile": "/home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/LoggingService0.log"}
+[2026-12-13 22:44:21.032 -0500] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '853298' is starting up on host 'ece-cadence01-l.ad.mtu.edu' {"logfile": "/home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/LoggingService0.log"}
+[2026-12-13 22:44:24.204 -0500] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '1'
+ {"logfile": "/home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/Service1.log"}
+[2026-12-13 22:44:24.205 -0500] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '853325' is starting up on host 'ece-cadence01-l.ad.mtu.edu' {"logfile": "/home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/Service1.log"}
+[2026-12-13 22:44:31.999 -0500] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '853298' stopped with exit code '0' {"logfile": "/home/campus27/tlhuynh/ee4271_final_rpk/logs_tlhuynh/logs0/LoggingService0.log"}
