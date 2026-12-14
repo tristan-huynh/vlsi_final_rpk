@@ -92,3 +92,59 @@
 \a cdsLibManager->viewLineEdit->value = "layout"
 \o MPS request: edit design
 \a nrListItemAction(cdsLibManager->gdmXTView 0 0)
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->cellListBox->value = "logs_tlhuynh"
+\a cdsLibManager->cellLineEdit->value = "logs_tlhuynh"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "logs0"
+\a cdsLibManager->viewLineEdit->value = "logs0"
+\a nrSetCurrentWindow(cdsLibManager)
+\a cdsLibManager->cellListBox->value = "instruction_reg"
+\a cdsLibManager->cellLineEdit->value = "instruction_reg"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\o MPS request: edit design
+\a nrListItemAction(cdsLibManager->gdmXTView 0 0)
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->cellLineEdit->value = ""
+\w Warning: The directory: '/home/campus27/tlhuynh/tlhuynh_EE4271_Lab1_' does not exist
+\w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1_'.
+\w Warning: The directory: '/home/campus27/tlhuynh/tlhuynh_EE4271_Lab1' does not exist
+\w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1'.
+\a cdsLibManager->libListBox->value = "ee4271_final_rpk"
+\a cdsLibManager->libLineEdit->value = "ee4271_final_rpk"
+\a cdsLibManager->cellListBox->value = "instruction_reg"
+\a cdsLibManager->cellLineEdit->value = "instruction_reg"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->libListBox->value = nil
+\a cdsLibManager->libLineEdit->value = ""
+\a cdsLibManager->cellListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->cellLineEdit->value = ""
+\w Warning: The directory: '/home/campus27/tlhuynh/tlhuynh_EE4271_Lab1_' does not exist
+\w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1_'.
+\w Warning: The directory: '/home/campus27/tlhuynh/tlhuynh_EE4271_Lab1' does not exist
+\w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1'.
+\a cdsLibManager->libListBox->value = "ee4271_final_rpk"
+\a cdsLibManager->libLineEdit->value = "ee4271_final_rpk"
+\a cdsLibManager->cellListBox->value = "instruction_reg"
+\a cdsLibManager->cellLineEdit->value = "instruction_reg"
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = ""
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewListBox->value = "schematic"
+\a cdsLibManager->viewLineEdit->value = "schematic"
