@@ -1,0 +1,6 @@
+verbose_input
+violation_mode prototype
+pin_inst_trunk_visible
+channel_mode_skip_side_pin
+p2t_row_mode
+pin_trunk_accessing_directions NSEWO
