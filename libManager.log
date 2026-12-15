@@ -1,13 +1,13 @@
 \o Program:		@(#)$CDS: libManager version 23.1 - CAT38 04/16/2025 22:12 (cpgbld17) $
 \o Sub version:		sub-version  s142 
-\o Arguments:		-mpssession virtuoso1552286 -mpshost ece-cadence01-l.ad.mtu.edu -masterPID 1552286 -ADVM 
+\o Arguments:		-mpssession virtuoso2016799 -mpshost ece-cadence01-l.ad.mtu.edu -masterPID 2016799 -ADVM 
 \o Working Directory:	ece-cadence01-l.ad.mtu.edu:/home/campus27/tlhuynh/ee4271_final_rpk
 \o 64-bit offsets
 \o Qt version: 		5.15.9
 \o Log file is "/home/campus27/tlhuynh/ee4271_final_rpk/libManager.log".
 \o Opening libManager window.
-\a nrSetCurrentWindow(cdsLibManager)
 \a nrResizeWindow(cdsLibManager list(9 32 1902 991))
+\a nrSetCurrentWindow(cdsLibManager)
 \o MPS virtuoso types registered: 68
 \o changeWorkingDir("/home/campus27/tlhuynh/ee4271_final_rpk") unnecessary.
 \o ddSetForcedLib("") unnecessary.
@@ -22,12 +22,17 @@
 \w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1_'.
 \w Warning: The directory: '/home/campus27/tlhuynh/tlhuynh_EE4271_Lab1' does not exist
 \w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1'.
-\a cdsLibManager->libListBox->value = "functional"
-\a cdsLibManager->libLineEdit->value = "functional"
+\a nrSetCurrentWindow(cdsLibManager)
 \a cdsLibManager->libListBox->value = "ee4271_final_rpk"
 \a cdsLibManager->libLineEdit->value = "ee4271_final_rpk"
-\a cdsLibManager->cellListBox->value = "register_8"
-\a cdsLibManager->cellLineEdit->value = "register_8"
+\a cdsLibManager->cellListBox->value = "data_reg"
+\a cdsLibManager->cellLineEdit->value = "data_reg"
+\a cdsLibManager->cellListBox->value = "pc_unit"
+\a cdsLibManager->cellLineEdit->value = "pc_unit"
+\a cdsLibManager->viewListBox->value = "layout"
+\a cdsLibManager->viewLineEdit->value = "layout"
+\a cdsLibManager->viewListBox->value = nil
+\a cdsLibManager->viewLineEdit->value = ""
 \a cdsLibManager->viewListBox->value = "layout"
 \a cdsLibManager->viewLineEdit->value = "layout"
 \o MPS request: edit design
@@ -45,8 +50,8 @@
 \w 	but was defined in libFile '/home/campus27/tlhuynh/cds.lib' for Lib 'tlhuynh_EE4271_Lab1'.
 \a cdsLibManager->libListBox->value = "ee4271_final_rpk"
 \a cdsLibManager->libLineEdit->value = "ee4271_final_rpk"
-\a cdsLibManager->cellListBox->value = "register_8"
-\a cdsLibManager->cellLineEdit->value = "register_8"
+\a cdsLibManager->cellListBox->value = "pc_unit"
+\a cdsLibManager->cellLineEdit->value = "pc_unit"
 \a cdsLibManager->viewListBox->value = "layout"
 \a cdsLibManager->viewLineEdit->value = "layout"
 \a cdsLibManager->viewLineEdit->value = ""
@@ -54,15 +59,8 @@
 \a cdsLibManager->viewListBox->value = "layout"
 \a cdsLibManager->viewLineEdit->value = "layout"
 \a nrSetCurrentWindow(cdsLibManager)
-\a cdsLibManager->cellListBox->value = "register_1"
-\a cdsLibManager->cellLineEdit->value = "register_1"
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewListBox->value = "layout"
-\a cdsLibManager->viewLineEdit->value = "layout"
-\a cdsLibManager->viewListBox->value = nil
-\a cdsLibManager->viewLineEdit->value = ""
-\a cdsLibManager->viewListBox->value = "layout"
-\a cdsLibManager->viewLineEdit->value = "layout"
-\o MPS request: edit design
-\a nrListItemAction(cdsLibManager->gdmXTView 0 0)
+\a nrSetWindowVisibility(cdsLibManager "hide")
+\a nrResizeWindow(cdsLibManager list(0 0 1902 991))
+\a nrSetWindowVisibility(cdsLibManager "show")
+\a nrSetCurrentWindow(cdsLibManager)
+\a nrResizeWindow(cdsLibManager list(9 32 1902 991))

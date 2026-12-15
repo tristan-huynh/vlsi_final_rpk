@@ -6,11 +6,11 @@
 LockStakeVersion               1.1
 LoginName                      tlhuynh
 HostName                       ece-cadence01-l.ad.mtu.edu
-ProcessIdentifier              1552728
-ProcessCreationTime_UTC        1797278209
-ProcessCreationTime_Readable   Mon Dec 14 14:56:49 2026 EST
+ProcessIdentifier              2019551
+ProcessCreationTime_UTC        1797296237
+ProcessCreationTime_Readable   Mon Dec 14 19:57:17 2026 EST
 AppIdentifier                  /opt/cadence-suite/virtuoso/tools/dfII/bin/64bit/libManager
 OSType                         lnx86
 ReasonForPlacingEditLock       log file
 FilePathUsedToEditLock         /home/campus27/tlhuynh/ee4271_final_rpk/libManager.log
-TimeEditLocked                 Mon Dec 14 14:56:49 2026 EST
+TimeEditLocked                 Mon Dec 14 19:57:17 2026 EST
