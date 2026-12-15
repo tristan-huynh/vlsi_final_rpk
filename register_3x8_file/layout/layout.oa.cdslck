@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      bnpaddoc
+HostName                       ece-cadence01-l.ad.mtu.edu
+ProcessIdentifier              1787507
+ProcessCreationTime_UTC        1797287774
+ProcessCreationTime_Readable   Mon Dec 14 17:36:14 2026 EST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /home/campus18/bnpaddoc/ee4271_final_rpk/register_3x8_file/layout/layout.oa.cdslck
+TimeEditLocked                 Mon Dec 14 17:37:41 2026 EST
