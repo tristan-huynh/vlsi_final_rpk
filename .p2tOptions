@@ -1,4 +1,5 @@
 verbose_input
+violation_mode prototype
 allow_cover_trunk_partially
 gate_twig_use_pin_width
 nongate_twig_use_pin_width
