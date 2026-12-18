@@ -1,4 +1,5 @@
 verbose_input
+violation_mode prototype
 trunk_extend_only
 pin_inst_trunk_visible
 channel_mode_skip_side_pin
